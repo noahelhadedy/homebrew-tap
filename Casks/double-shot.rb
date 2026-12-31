@@ -1,6 +1,6 @@
 cask "double-shot" do
-  version "1.1.0"
-  sha256 "e11f7a1dc1cdf812c80d1812bba64ed5d17f5f46526e62fa76678116c4e190a6"
+  version "1.1.1"
+  sha256 "fb1b309860de1ae754330529507b08ff64610b261265d37d7fe88f81b0a7731d"
 
   url "https://github.com/noahelhadedy/double-shot/releases/download/v#{version}/DoubleShot-#{version}.zip"
   name "Double Shot"
