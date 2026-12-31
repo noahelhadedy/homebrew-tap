@@ -1,6 +1,6 @@
 cask "double-shot" do
-  version "1.0.7"
-  sha256 "ddf1d947efe033fe5dd86c55710860590558159f1e606991aa0d8dda652320a9"
+  version "1.1.0"
+  sha256 "e11f7a1dc1cdf812c80d1812bba64ed5d17f5f46526e62fa76678116c4e190a6"
 
   url "https://github.com/noahelhadedy/double-shot/releases/download/v#{version}/DoubleShot-#{version}.zip"
   name "Double Shot"
@@ -39,6 +39,6 @@ cask "double-shot" do
 
   caveats <<~EOS
     If you turned on lid closed mode, remove its permission before uninstalling:
-    open Double Shot > Settings > Lid Closed > Remove Permission.
+    open Double Shot > Settings > Lid Closed > Remove.
   EOS
 end
